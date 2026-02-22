@@ -17,6 +17,7 @@ print("Less than:", num3 < num4)
 print("Greater than or equal to:", num3 >= num4)
 print("Less than or equal to:", num3 <= num4)
 
+# Logical operator
 num5 = True
 num6 = False
 print("Logical AND:", num5 and num6)
