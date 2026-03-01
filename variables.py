@@ -14,13 +14,13 @@ print(bool)
 print(type(bool))
 
 # Input And Output
-text1 = "Hello"
-print(text1)
+tex1 = "Hello"
+print(text)
 text2 = "Hello World"
 print("Text:",text2)
-text3 = input("Enter your text: ")
-print("Text:",text3)
-num2 = int(input("Enter your integer number: "))
-print("Integer Number:",num2)
-num3 = float(input("Enter your float number: "))
-print("Float Number:",num3)
+text3 = input("Enter Your Text: ")
+print("Text:", text3)
+num2 = int(input("Enter Your Integer Number: "))
+print("Integer Number:", num2)
+num3 = float(input("Enter Your Float Number: "))
+print("Float Number", num3)
